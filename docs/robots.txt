@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+# Apercu prive. Ne pas deployer avant autorisation.
