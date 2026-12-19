@@ -1,0 +1,23 @@
+{
+  "application": "HUMAN AI",
+  "publisher": "NOVYX",
+  "manifest_version": 1,
+  "channel": "stable",
+  "published": false,
+  "latest_version": null,
+  "minimum_supported_version": null,
+  "release_date": null,
+  "priority": "standard",
+  "mandatory": false,
+  "download_url": null,
+  "sha256": null,
+  "signature": null,
+  "changelog": [],
+  "notifications": {
+    "banner_duration_seconds": 5,
+    "reminder_interval_minutes": 45,
+    "email_reminder_hours": [3, 8, 24],
+    "critical_restriction_hours": 48,
+    "delete_account": false
+  }
+}
