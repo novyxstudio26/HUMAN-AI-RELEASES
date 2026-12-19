@@ -2,7 +2,7 @@
   "application": "HUMAN AI",
   "publisher": "NOVYX",
   "manifest_version": 1,
-  "channel": "stable",
+  "channel": "preview",
   "published": false,
   "latest_version": null,
   "minimum_supported_version": null,
