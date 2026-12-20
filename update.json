@@ -1,23 +1,5 @@
 {
-  "application": "HUMAN AI",
-  "publisher": "NOVYX",
-  "manifest_version": 1,
-  "channel": "stable",
-  "published": false,
-  "latest_version": null,
-  "minimum_supported_version": null,
-  "release_date": null,
-  "priority": "standard",
-  "mandatory": false,
-  "download_url": null,
-  "sha256": null,
-  "signature": null,
-  "changelog": [],
-  "notifications": {
-    "banner_duration_seconds": 5,
-    "reminder_interval_minutes": 45,
-    "email_reminder_hours": [3, 8, 24],
-    "critical_restriction_hours": 48,
-    "delete_account": false
-  }
+    "published":  true,
+    "signed_payload":  "eyJhcHBsaWNhdGlvbiI6IkhVTUFOIEFJIiwicHVibGlzaGVyIjoiTk9WWVgiLCJtYW5pZmVzdF92ZXJzaW9uIjoxLCJjaGFubmVsIjoic3RhYmxlIiwicHVibGlzaGVkIjp0cnVlLCJzaW11bGF0aW9uIjpmYWxzZSwibGF0ZXN0X3ZlcnNpb24iOiIwLjEuMjkiLCJwdWJsaWNfdmVyc2lvbiI6IlYwLjEiLCJtaW5pbXVtX3N1cHBvcnRlZF92ZXJzaW9uIjpudWxsLCJyZWxlYXNlX2RhdGUiOiIyMDI2LTEyLTIwVDEzOjQ0OjI2WiIsInByaW9yaXR5Ijoic3RhbmRhcmQiLCJtYW5kYXRvcnkiOmZhbHNlLCJkb3dubG9hZF91cmwiOm51bGwsInNoYTI1NiI6bnVsbCwiaW5zdGFsbGVyX3VybCI6Imh0dHBzOi8vZ2l0aHViLmNvbS9ub3Z5eHN0dWRpbzI2L0hVTUFOLUFJLVJFTEVBU0VTL3JlbGVhc2VzL2Rvd25sb2FkL1YwLjEvSFVNQU4tQUktU2V0dXAuZXhlIiwiaW5zdGFsbGVyX3NoYTI1NiI6Ijg2OWQxYWJhMmMxODZiM2Y4MDkwOWE4YTU1YmNmOTM4NzU5NzUzNTg0ZmU0ZTcyNDViYjkwZTA5OGVjZDgzMzEiLCJjaGFuZ2Vsb2ciOlsiUHJlbWllcmUgdmVyc2lvbiBwdWJsaXF1ZSBkZSBIVU1BTiBBSSIsIkFzc2lzdGFudCBIVU1BTiAwLjEgYmFzZSBzdXIgUXdlbiIsIkhvbG9ncmFtbWVzIG1hc2N1bGluIGV0IGZlbWluaW4iLCJJbnN0YWxsYXRpb24gdW5pcXVlIHNhbnMgZG91YmxvbnMiLCJDb252ZXJzYXRpb25zIGxvY2FsZXMgZXQgcHJvdGVjdGlvbiBkZXMgZG9ubmVlcyJdLCJub3RpZmljYXRpb25zIjp7ImJhbm5lcl9kdXJhdGlvbl9zZWNvbmRzIjo1LCJyZW1pbmRlcl9pbnRlcnZhbF9taW51dGVzIjo0NSwiZW1haWxfcmVtaW5kZXJfaG91cnMiOlszLDgsMjRdLCJjcml0aWNhbF9yZXN0cmljdGlvbl9ob3VycyI6NDgsImRlbGV0ZV9hY2NvdW50IjpmYWxzZX19",
+    "signature":  "cZ/PH2fHCKz58/Svq6xP70jJ+DCPBRAafblLZ0aIzsqPcu7W+h2RRIliukDSpTjisqADBq5zE8Cki8weNY9YzgucQ5FchILz3WKoXHMGe0tonMPUPWeDnqwB7IIHdO6pAGcjUKTWuR6s0HIoPm4IYnRWvO8LGad/rULlOaxZmjZK+pOAi9HMarVm0Mw+TULuPsQanmHJmiPUFdO1UHfzksmEKNDl/wdxOb1IA+QxUjy7gu7NPrGLeqPik9aemruvTDJMZ+Eh4T12fWxCs03wUZWHFtlmAk+p+w3LEhUu2w3SWelisX33B+Ucjs67Nm62It1XIBYLBTWtXd6uq7kVGIUFUYWj2JRryepb5KZrdo5W1mz2Xa4mZVvyaaUX+JIuFZUMnjs5y+WxHsCWraNR2VqWNZ1CXwcLK53q7BrnlSv6286ZqkQ+juOCSI9YN5Yp35tVLnltG8evU7vIVDFLMd5lPkK6aJkEgqaSturq5aXNHGusbaQQVSAjeoDrqmwprGuuO4yWFYqyK8BMqHTnXg1vqhxVtvnK4ANI6Jbt1Cjuk7Gc6mwaAlaK4liZLcty+Ohsw+ah8BKVhlGxVYxqqqWgLdqq51t+EvZPew8ZC6Re+B78X3S82x9a24n/b9YaSSevdtE7TdG9TW3dslquVCgdrUdDA9KWlD4T5x3D0Ro="
 }
