@@ -1,3 +1,4 @@
 User-agent: *
-Disallow: /
-# Apercu prive. Ne pas deployer avant autorisation.
+Allow: /
+
+Sitemap: https://novyxstudio26.github.io/HUMAN-AI-RELEASES/sitemap.xml
