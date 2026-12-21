@@ -78,7 +78,7 @@ const keyData={"kty": "RSA", "n": "w95DfLqHiFkZS197eS5wofxap1vtnoGHip8Pk7OL7kjwZ
 const url='https://raw.githubusercontent.com/novyxstudio26/HUMAN-AI-RELEASES/main/update.json';
 const $=id=>document.getElementById(id), set=(id,v)=>$(id).textContent=v;
 const btn=$('downloadButton'); let link=null,busy=false;
-const privatePreview=true;
+const privatePreview=false;
 const bytes=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
 function reset(message){link=null;btn.disabled=true;btn.textContent='Téléchargement indisponible';set('releaseStatus',message);set('releaseVersion','HUMAN AI — À venir');set('detailVersion','Non confirmée');set('detailDate','—');set('detailPriority','—');set('heroVersion','Découvrir HUMAN AI');set('heroStatus','APERÇU');set('footerVersion','Aperçu');set('releaseNotes','Aucune note publique vérifiée.');}
 function installer(p){if(typeof p.installer_url!=='string')return null;try{const u=new URL(p.installer_url);if(u.origin!=='https://github.com'||u.username||u.password||u.search||u.hash||!/^\/novyxstudio26\/HUMAN-AI-RELEASES\/releases\/download\/[A-Za-z0-9._-]+\/[A-Za-z0-9._-]+\.exe$/i.test(u.pathname)||!/^([a-f0-9]{64})$/i.test(p.installer_sha256||''))return null;return u.href}catch{return null}}
